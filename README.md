@@ -7,6 +7,7 @@ Repo này chỉ chứa thông tin VinFast: bảng giá, kịch bản tư vấn, 
 ## Cấu trúc
 - `thong-tin-ban-hang.md` - thông tin Page VinFast, showroom, liên hệ công khai
 - `bang-gia/bang-gia-vinfast.md` - bảng giá, khuyến mãi, xe sẵn VinFast
+- `tai-lieu-nha-may/vinfast.md` - nguồn chính thức VinFast, danh mục dòng xe/phiên bản và quy tắc tra cứu thông số, pin/sạc, hình ảnh
 - `script/script-chot-khach.md` - kịch bản tư vấn và chốt khách VinFast
 - `script/quang-cao/` - sườn bài đăng và lịch đăng Page VinFast
 - `quy-tac-lam-viec.md` - giọng văn, điều được hứa, điều phải hỏi trước khi đăng
