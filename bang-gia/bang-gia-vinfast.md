@@ -1,7 +1,9 @@
 # Bảng giá VinFast
 
 ## Bảng giá hiện có
-- Chưa có bảng giá VinFast do Xuân gửi. Khi Xuân gửi dữ liệu nhãn “TL V”, lưu theo cấu trúc giống Hyundai: thư mục `bang-gia/<năm-tháng>-<khu-vực>/`, gồm bản Markdown để đọc và bản CSV để lọc/tính toán; ghi rõ nguồn, ngày áp dụng, khu vực, chính sách pin/thuê pin và thông tin nào được đăng công khai. Bảng mới nhất là bảng hiện hành, bảng cũ giữ làm lịch sử.
+- [Chính sách bán hàng áp dụng từ 23/11/2026](2026-11-23-chinh-sach-ban-hang/chinh-sach-ban-hang-vinfast-2026-11-23.md) — 29 dòng xe/phiên bản, Xuân gửi ngày 15/12/2026. **Nội bộ, không đăng công khai** các cột giá tối thiểu nhà máy, giá giảm XHD, TVBH, thưởng và chế tài. Ảnh ghi thời hạn “23/11 đến 31/11” (31/11 không có trên lịch), cần Xuân xác nhận lại thời hạn đúng.
+- Dữ liệu lọc/tính toán: `2026-11-23-chinh-sach-ban-hang/chinh-sach-ban-hang-vinfast-2026-11-23.csv`
+- Khi Xuân gửi bảng mới nhãn “TL V”, lưu theo cấu trúc giống Hyundai: thư mục theo ngày/tháng và khu vực nếu có, gồm Markdown và CSV; bảng mới nhất là bảng hiện hành, bảng cũ giữ làm lịch sử.
 
 ## Mẫu bổ sung thông tin khác
 Ngày cập nhật:
