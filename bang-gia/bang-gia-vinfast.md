@@ -1,5 +1,9 @@
 # Bảng giá VinFast
 
+## Bảng giá hiện có
+- Chưa có bảng giá VinFast do Xuân gửi. Khi Xuân gửi dữ liệu nhãn “TL V”, lưu theo cấu trúc giống Hyundai: thư mục `bang-gia/<năm-tháng>-<khu-vực>/`, gồm bản Markdown để đọc và bản CSV để lọc/tính toán; ghi rõ nguồn, ngày áp dụng, khu vực, chính sách pin/thuê pin và thông tin nào được đăng công khai. Bảng mới nhất là bảng hiện hành, bảng cũ giữ làm lịch sử.
+
+## Mẫu bổ sung thông tin khác
 Ngày cập nhật:
 Nguồn giá:
 Ghi chú chung:
