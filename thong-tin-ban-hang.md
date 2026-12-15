@@ -1,8 +1,8 @@
 # Thông tin bán hàng VinFast
 
 ## Page VinFast
-- Tên Page:
-- Link Page:
+- Tên Page: Vinfast Long An 62
+- Link Page: https://www.facebook.com/vinfastlongan6270 (Xuân xác nhận ngày 15/12/2026; Page nằm trong danh sách Page tài khoản Xuan Lee quản lý, Muse có thể soạn nháp/lên lịch sau khi Xuân duyệt nội dung)
 - Showroom / đại lý:
 - Địa chỉ:
 - Khu vực bán chính:
