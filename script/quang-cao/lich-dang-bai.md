@@ -5,7 +5,8 @@
 - Cập nhật: 21/12/2026 — dùng kho hình ảnh TL V cho ảnh đăng bài Page VinFast.
 - Tần suất đăng (Mr.LAX chốt 21/12/2026, thay lịch 2 bài/ngày): mỗi ngày 3 bài lúc 8:30, 14:00 và 20:00, gồm 2 bài viết kèm ảnh TL V và 1 video tùy chỉnh.
 - Phân bổ khung giờ: 8:30 bài viết, 14:00 bài viết, 20:00 video tùy chỉnh (giờ vàng buổi tối).
-- Video: đổi nhạc nền thành nhạc Premium an toàn bản quyền, âm lượng nhỏ dưới giọng đọc; không dùng nhạc dễ bị đánh bản quyền.
+- Video: edit theo **lệnh 1** của Mr.LAX (chốt 21/12/2026 cho video Page Vin): cắt khoảng lặng dài hơn 0,4 giây, dọc 9:16 1080×1920 30fps giữ người/xe ở giữa khung, zoom cận 110% xen kẽ theo từng đoạn cắt, tiêu đề chữ vàng to phía trên trong vùng an toàn, cân âm lượng giọng mục tiêu -14 LUFS, hook 3 giây đầu, 1 thông điệp 1 CTA, giao 1 clip MP4 hoàn chỉnh duy nhất.
+- Nhạc video: đổi nhạc nền thành nhạc Premium an toàn bản quyền, âm lượng nhỏ dưới giọng đọc; không dùng nhạc dễ bị đánh bản quyền.
 
 ## Nguồn hình ảnh bắt buộc
 
