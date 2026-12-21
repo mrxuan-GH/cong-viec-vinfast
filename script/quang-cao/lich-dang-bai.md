@@ -46,3 +46,7 @@ Tên file đầy đủ bắt đầu bằng `2026-12-16_`, tra trong `kho-anh-vin
 | Ngày giờ đăng | Mẫu xe | Chủ đề | Ảnh TL V đã dùng (tên file) | Trạng thái | Link bài |
 |---|---|---|---|---|---|
 |  |  |  |  | Ý tưởng / Đang soạn / Chờ duyệt / Đã hẹn giờ / Đã đăng |  |
+
+
+## Trạng thái 21/12/2026
+Meta khóa xác minh, Facebook chưa liên kết Muse: Muse soạn bộ bài mỗi sáng khoảng 7:30 gửi Mr.LAX duyệt, anh đăng tay các khung 8:30/14:00/20:00. Không tự đăng khi chưa duyệt/liên kết.
