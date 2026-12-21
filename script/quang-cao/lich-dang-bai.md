@@ -17,7 +17,8 @@
 - Ảnh phải đúng dòng xe, đúng màu nhắc trong bài; không dùng ảnh xe bản nước ngoài.
 - Biển showroom trong ảnh có “voucher chuyển đổi xanh lên tới 80 triệu đồng, ưu đãi 9%*”: chỉ dùng kèm điều kiện áp dụng, không cam kết mọi khách đều nhận.
 - Không ghi giá/chính sách nội bộ khi chưa có bảng giá công khai Mr.LAX xác nhận.
-- Mr.LAX duyệt bài + ảnh trước khi đăng/hẹn giờ.
+- Mr.LAX duyệt bài + ảnh/video trước khi đăng/hẹn giờ.
+- Tự động hóa (Mr.LAX chốt 21/12/2026): Muse tự lấy ảnh từ kho TL V đúng mẫu xe/màu của khung giờ, tự chèn vào bài viết 8:30 và 14:00, và tự dựng video khung 20:00 từ ảnh TL V của mẫu xe đó theo lệnh 1 + nhạc Premium, rồi gửi Mr.LAX duyệt trước khi đăng. Không cần Mr.LAX gửi ảnh từng bài.
 
 ## Cách chọn ảnh cho mỗi bài
 
