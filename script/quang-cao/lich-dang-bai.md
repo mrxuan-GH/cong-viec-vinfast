@@ -3,7 +3,9 @@
 - Tên Page: Vinfast Long An 62
 - Link Page: https://www.facebook.com/vinfastlongan6270
 - Cập nhật: 21/12/2026 — dùng kho hình ảnh TL V cho ảnh đăng bài Page VinFast.
-- Tần suất đăng (Mr.LAX chốt 21/12/2026): mỗi ngày 2 bài, lúc 11:30 và 20:00.
+- Tần suất đăng (Mr.LAX chốt 21/12/2026, thay lịch 2 bài/ngày): mỗi ngày 3 bài lúc 8:30, 14:00 và 20:00, gồm 2 bài viết kèm ảnh TL V và 1 video tùy chỉnh.
+- Phân bổ khung giờ: 8:30 bài viết, 14:00 bài viết, 20:00 video tùy chỉnh (giờ vàng buổi tối).
+- Video: đổi nhạc nền thành nhạc Premium an toàn bản quyền, âm lượng nhỏ dưới giọng đọc; không dùng nhạc dễ bị đánh bản quyền.
 
 ## Nguồn hình ảnh bắt buộc
 
@@ -22,9 +24,9 @@
 2. Ưu tiên bộ 3–5 ảnh: ngoại thất trước 3/4 → nội thất tổng thể → hàng ghế sau/cốp sau → chi tiết (vô lăng, màn hình, cần số).
 3. Ghi tên file ảnh đã dùng vào bảng lịch để không đăng trùng ảnh liên tiếp; hết vòng thì quay lại từ đầu bộ của dòng xe đó.
 
-## Lịch xoay vòng mẫu xe — mỗi ngày 2 bài 11:30 và 20:00
+## Lịch xoay vòng mẫu xe — mỗi ngày 3 bài 8:30, 14:00, 20:00
 
-Xoay vòng 6 mẫu xe theo thứ tự dưới đây: bài 11:30 lấy mẫu tiếp theo trong vòng, bài 20:00 lấy mẫu kế tiếp; hết vòng quay lại VF3. Không đăng 2 bài cùng một mẫu xe trong cùng một ngày.
+Xoay vòng 6 mẫu xe theo thứ tự dưới đây cho cả 3 khung giờ (8:30 bài viết → 14:00 bài viết → 20:00 video); hết vòng quay lại VF3. Không đăng trùng mẫu xe trong cùng một ngày. Video 20:00 dùng hình ảnh/video TL V đúng mẫu xe của khung đó, nhạc nền Premium an toàn bản quyền.
 
 | Thứ tự | Mẫu xe | Bộ ảnh TL V gợi ý (tên file) | Trạng thái |
 |---|---|---|---|
