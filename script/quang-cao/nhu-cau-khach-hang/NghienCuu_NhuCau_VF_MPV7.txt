@@ -1,0 +1,12 @@
+NGHIÊN CỨU NHU CẦU KHÁCH HÀNG QUAN TÂM VINFAST VF MPV7
+Ngày lập: 22/12/2026. Nguồn kèm theo: file ThongTin_VF_MPV7.txt, DoiTuong_VF_MPV7.txt, file từ khóa tải về Google Trends/Keyword Tool khi tra cứu, từ khóa Google gợi ý note tay.
+Prompt mẫu: Tôi đang nghiên cứu nhu cầu khách hàng quan tâm dòng xe VF MPV7 (thông tin trong file đính kèm). Tôi có tìm các từ khóa trên Google liên quan dòng xe này, để trong các file đính kèm. Tôi còn note được các từ khóa từ google gợi ý: có bền không, giá, rộng không. Hãy chọn lọc, gom nhóm nhu cầu, liệt kê từ khóa đại diện, ngắn gọn, tạo file .txt.
+
+NHU CẦU THEO NHÓM TỪ KHÓA
+1. Giá/mua xe: giá vf mpv7, lăn bánh long an, trả góp, ưu đãi cuối năm, lái thử.
+2. Mẫu mới: vf mpv7 2026, bản mới khác gì, khi nào có xe.
+3. Rộng rãi/thực dụng: rộng không, cốp, hàng ghế sau, chở gia đình, đi Tết/về quê.
+4. Độ bền/chi phí dùng: có bền không, hao nhiên liệu/sạc không, bảo dưỡng, bảo hành.
+5. So sánh: nên mua bản nào, so xe cùng phân khúc, lên đời từ dòng thấp hơn.
+6. Trang bị/an toàn: bản cao cấp có gì, camera, màn hình, hỗ trợ lái, túi khí.
+Gợi ý quảng cáo: mỗi bài 1 nhóm nhu cầu, 1 hook từ khóa khách tìm, 1 CTA inbox BÁO GIÁ/lái thử. Tra Trends+Keyword bắt buộc trước khi viết, ghi ngày tra cứu, gửi Mr.LAX duyệt. Không bịa giá/tồn kho/giao xe.
